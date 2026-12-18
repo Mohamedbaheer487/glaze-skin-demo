@@ -1,0 +1,10 @@
+
+:root{--bg:#fbf8f3;--fg:#1d1a16;--muted:#77705f;--card:#fff;--line:#ece4d6;--soft:#f4ecdd;--acc:#a8862f;--acc-ink:#fff;--acc2:#a8862f;--navbg:rgba(251,248,243,.9);
+--hf:'Cormorant Garamond',Georgia,serif;--bf:Jost,system-ui,sans-serif;--hw:500;--ls:-.01em;--h1:clamp(54px,7.4vw,104px);--h2:clamp(40px,5vw,70px);--mr:300px 300px 28px 28px;--cr:4px;--cr2:6px;--br:2px;--lr:50%;
+--sbg:#1d1a16;--sfg:#e9d9b0;--bkbg:#1d1a16;--bkfg:#f6efe2;--bkmut:#c9bda3;--fmbg:#fbf8f3}
+.btn{letter-spacing:.08em;text-transform:uppercase;font-size:13px}.kick{color:#8a6d22}
+.hero-split{background:radial-gradient(circle at 85% 20%,#f1e4c8 0,transparent 45%)}
+.hbadge{border-radius:2px;letter-spacing:.04em}.strip div{font-style:italic;font-size:28px}
+.card{border-radius:4px}.ci{height:280px}.cb h3{font-size:28px;font-weight:500}
+.book h2 em{color:#e3c77f}.pts i{border-radius:50%}
+html[lang=ar] .btn{letter-spacing:0}
